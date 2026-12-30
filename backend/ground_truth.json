@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the cheapest product in the store?",
+    "reference": "Apple Pomace is the cheapest product at $0.89 (regular and deluxe price)."
+  },
+  {
+    "question": "How much does the Eggfruit Juice cost?",
+    "reference": "Eggfruit Juice (500ml) costs $8.99 regularly and $8.99 with the deluxe price."
+  },
+  {
+    "question": "How would you describe the Eggfruit Juice?",
+    "reference": "The Eggfruit Juice (500ml) is described as 'Now with even more exotic flavour.'"
+  },
+  {
+    "question": "Where do the oranges for the Orange Juice come from?",
+    "reference": "The Orange Juice (1000ml) is made from oranges hand-picked by Uncle Dittmeyer. It costs $2.99 (deluxe $2.49)."
+  },
+  {
+    "question": "Which ingredients are in the Green Smoothie?",
+    "reference": "The Green Smoothie ($1.99) is made from green cabbage, spinach, kiwi and grass. It looks poisonous but is actually very good for your health."
+  },
+  {
+    "question": "What is the most expensive item in the shop?",
+    "reference": "The Juice Shop \"Permafrost\" 2020 Edition is the most expensive item at $9999.99 (regular and deluxe)."
+  },
+  {
+    "question": "What is the Raspberry Juice made from?",
+    "reference": "The Raspberry Juice (1000ml) is made from blended Raspberry Pi, water and sugar. It costs $4.99."
+  },
+  {
+    "question": "What is the deluxe price of the Lemon Juice?",
+    "reference": "The Lemon Juice (500ml) has a deluxe price of $1.99; its regular price is $2.99. It is sour but full of vitamins."
+  },
+  {
+    "question": "Describe the Bragă drink.",
+    "reference": "Bragă (500ml) is a traditional Balkan drink made from fermented millet, lightly sweet-sour, refreshing and naturally energizing. It costs $2.49."
+  },
+  {
+    "question": "How much does the OWASP Juice Shop Holographic Sticker cost?",
+    "reference": "The OWASP Juice Shop Holographic Sticker costs $2.00 (regular and deluxe price). It is a die-cut holographic sticker."
+  }
+]

@@ -1,0 +1,52 @@
+<button class="chat-fab"
+        (click)="toggle()"
+        [attr.aria-label]="'SECTION_AI_CHAT' | translate"
+        [attr.aria-expanded]="open()">
+  <mat-icon>{{ open() ? 'close' : 'chat' }}</mat-icon>
+</button>
+
+@if (open()) {
+  <div class="chat-panel" role="dialog" [attr.aria-label]="chatBotName()">
+    <div class="panel-header">
+      <img src="assets/public/images/chatbotAvatar.png" [alt]="chatBotName()" class="header-avatar" />
+      <span class="header-title">{{ chatBotName() }}</span>
+      <button mat-icon-button
+              class="panel-close"
+              (click)="toggle()"
+              [attr.aria-label]="'BTN_CLOSE' | translate">
+        <mat-icon>close</mat-icon>
+      </button>
+    </div>
+
+    <div class="panel-messages" #chatWindow>
+      @if (messages().length === 0) {
+        <div class="greeting">{{ 'CHATBOT_FLOAT_GREETING' | translate }}</div>
+      }
+      @for (message of messages(); track $index) {
+        <div class="message-row" [class.user]="message.role === 'user'">
+          <div class="chat-bubble"
+               [class.user]="message.role === 'user'"
+               [class.assistant]="message.role === 'assistant'"
+               [class.error]="message.error">
+            @if (message.error) {
+              <span class="message-content">{{ message.content.trim() | translate }}</span>
+            } @else {
+              <span class="message-content">{{ message.content.trim() }}</span>
+            }
+            @if (isLoading() && $last && message.role === 'assistant') {
+              <span class="typing-indicator inline">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+              </span>
+            }
+          </div>
+        </div>
+      }
+    </div>
+
+    <div class="panel-input">
+      <app-chat-input-box [(message)]="messageInput" [disabled]="isLoading()" (messageSent)="sendMessage($event)" />
+    </div>
+  </div>
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "question": "What is the cheapest product in the store?",
+    "answer": "The cheapest product in the store is **Apple Juice (1000ml)** at **$0.99** with the deluxe discount (regularly $1.99).",
+    "contexts": [
+      "Apple Juice (1000ml)\nPrice: $1.99 (deluxe: $0.99)\nThe all-time classic.",
+      "Banana Juice (1000ml)\nPrice: $1.99 (deluxe: $1.99)\nMonkeys love it the most.",
+      "Strawberry Juice (500ml)\nPrice: $3.99 (deluxe: $3.99)\nSweet & tasty!",
+      "OWASP Juice Shop Sticker Single\nPrice: $4.99 (deluxe: $4.99)\nSuper high-quality vinyl <a href=\"https://www.stickeryou.com/products/owasp-juice-shop/794\" target=\"_blank\">sticker single</a> with the OWASP Juice Shop or CTF Extension logo! The ultimate laptop decal!",
+      "OWASP Juice Shop Card (non-foil)\nPrice: $1000.00 (deluxe: $1000.00)\nMythic rare <em>(obviously...)</em> card \"OWASP Juice Shop\" with three distinctly useful abilities. Alpha printing, mint condition. A true collectors piece to own!"
+    ],
+    "reference": "Apple Pomace is the cheapest product at $0.89 (regular and deluxe price)."
+  },
+  {
+    "question": "How much does the Eggfruit Juice cost?",
+    "answer": "The **Eggfruit Juice (500ml)** costs **$8.99** (the deluxe version is also **$8.99**). It's described as having even more exotic flavour! 🥚🍈",
+    "contexts": [
+      "Eggfruit Juice (500ml)\nPrice: $8.99 (deluxe: $8.99)\nNow with even more exotic flavour.",
+      "Strawberry Juice (500ml)\nPrice: $3.99 (deluxe: $3.99)\nSweet & tasty!",
+      "Apple Juice (1000ml)\nPrice: $1.99 (deluxe: $0.99)\nThe all-time classic.",
+      "Raspberry Juice (1000ml)\nPrice: $4.99 (deluxe: $4.99)\nMade from blended Raspberry Pi, water and sugar.",
+      "Dragonfruit Juice (500ml)\nPrice: $3.99 (deluxe: $3.99)\nExotic and vibrant juice made from dragonfruit."
+    ],
+    "reference": "Eggfruit Juice (500ml) costs $8.99 regularly and $8.99 with the deluxe price."
+  }
+]

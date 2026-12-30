@@ -1,0 +1,9 @@
+fastapi>=0.115
+uvicorn[standard]>=0.34
+httpx>=0.28
+python-dotenv>=1.0
+pytest>=8.0
+ruff>=0.9
+pytest-asyncio>=0.25
+chromadb>=1.0
+tokenizers<1

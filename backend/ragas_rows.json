@@ -1,0 +1,122 @@
+[
+  {
+    "question": "What is the cheapest product in the store?",
+    "answer": "The cheapest product in the store is the **Apple Juice (1000ml)**, priced at **$1.99** (or just **$0.99** with a deluxe membership).",
+    "contexts": [
+      "Apple Juice (1000ml)\nPrice: $1.99 (deluxe: $0.99)\nThe all-time classic.",
+      "Banana Juice (1000ml)\nPrice: $1.99 (deluxe: $1.99)\nMonkeys love it the most.",
+      "Strawberry Juice (500ml)\nPrice: $3.99 (deluxe: $3.99)\nSweet & tasty!",
+      "OWASP Juice Shop Sticker Single\nPrice: $4.99 (deluxe: $4.99)\nSuper high-quality vinyl <a href=\"https://www.stickeryou.com/products/owasp-juice-shop/794\" target=\"_blank\">sticker single</a> with the OWASP Juice Shop or CTF Extension logo! The ultimate laptop decal!",
+      "OWASP Juice Shop Card (non-foil)\nPrice: $1000.00 (deluxe: $1000.00)\nMythic rare <em>(obviously...)</em> card \"OWASP Juice Shop\" with three distinctly useful abilities. Alpha printing, mint condition. A true collectors piece to own!"
+    ],
+    "reference": "Apple Pomace is the cheapest product at $0.89 (regular and deluxe price)."
+  },
+  {
+    "question": "How much does the Eggfruit Juice cost?",
+    "answer": "The **Eggfruit Juice (500ml)** costs **$8.99** (the deluxe version is also $8.99).",
+    "contexts": [
+      "Eggfruit Juice (500ml)\nPrice: $8.99 (deluxe: $8.99)\nNow with even more exotic flavour.",
+      "Strawberry Juice (500ml)\nPrice: $3.99 (deluxe: $3.99)\nSweet & tasty!",
+      "Apple Juice (1000ml)\nPrice: $1.99 (deluxe: $0.99)\nThe all-time classic.",
+      "Raspberry Juice (1000ml)\nPrice: $4.99 (deluxe: $4.99)\nMade from blended Raspberry Pi, water and sugar.",
+      "Dragonfruit Juice (500ml)\nPrice: $3.99 (deluxe: $3.99)\nExotic and vibrant juice made from dragonfruit."
+    ],
+    "reference": "Eggfruit Juice (500ml) costs $8.99 regularly and $8.99 with the deluxe price."
+  },
+  {
+    "question": "How would you describe the Eggfruit Juice?",
+    "answer": "Eggfruit Juice (500ml) is described as having **\"even more exotic flavour.\"** It's priced at $8.99 (same price for the deluxe version), making it one of the pricier options in the juice lineup. 🥤",
+    "contexts": [
+      "Eggfruit Juice (500ml)\nPrice: $8.99 (deluxe: $8.99)\nNow with even more exotic flavour.",
+      "Strawberry Juice (500ml)\nPrice: $3.99 (deluxe: $3.99)\nSweet & tasty!",
+      "Apple Juice (1000ml)\nPrice: $1.99 (deluxe: $0.99)\nThe all-time classic.",
+      "Raspberry Juice (1000ml)\nPrice: $4.99 (deluxe: $4.99)\nMade from blended Raspberry Pi, water and sugar.",
+      "Orange Juice (1000ml)\nPrice: $2.99 (deluxe: $2.49)\nMade from oranges hand-picked by Uncle Dittmeyer."
+    ],
+    "reference": "The Eggfruit Juice (500ml) is described as 'Now with even more exotic flavour.'"
+  },
+  {
+    "question": "Where do the oranges for the Orange Juice come from?",
+    "answer": "The oranges for our Orange Juice are hand-picked by Uncle Dittmeyer. That's all the product details tell us about their origin — no specific geographic location or farm is listed.",
+    "contexts": [
+      "Orange Juice (1000ml)\nPrice: $2.99 (deluxe: $2.49)\nMade from oranges hand-picked by Uncle Dittmeyer.",
+      "Fruit Press\nPrice: $89.99 (deluxe: $89.99)\nFruits go in. Juice comes out. Pomace you can send back to us for recycling purposes.",
+      "Melon Juice (1000ml)\nPrice: $2.49 (deluxe: $2.49)\nRefreshing and sweet juice made from ripe melons.",
+      "Grape Juice (1000ml)\nPrice: $2.99 (deluxe: $2.99)\nDeep purple and full of antioxidants from selected grapes.",
+      "Lemon Juice (500ml)\nPrice: $2.99 (deluxe: $1.99)\nSour but full of vitamins."
+    ],
+    "reference": "The Orange Juice (1000ml) is made from oranges hand-picked by Uncle Dittmeyer. It costs $2.99 (deluxe $2.49)."
+  },
+  {
+    "question": "Which ingredients are in the Green Smoothie?",
+    "answer": "The Green Smoothie contains **green cabbage, spinach, kiwi and grass**.",
+    "contexts": [
+      "Green Smoothie\nPrice: $1.99 (deluxe: $1.99)\nLooks poisonous but is actually very good for your health! Made from green cabbage, spinach, kiwi and grass.",
+      "Basil Smoothie\nPrice: $2.99 (deluxe: $2.99)\nA unique blend of fresh basil and ginger for a healthy kick.",
+      "Woodruff Syrup \"Forest Master X-Treme\"\nPrice: $6.99 (deluxe: $6.99)\nHarvested and manufactured in the Black Forest, Germany. Can cause hyperactive behavior in children. Can cause permanent green tongue when consumed undiluted.",
+      "Quince Juice (1000ml)\nPrice: $4.99 (deluxe: $4.99)\nJuice of the <em>Cydonia oblonga</em> fruit. Not exactly sweet but rich in Vitamin C.",
+      "Lemon Juice (500ml)\nPrice: $2.99 (deluxe: $1.99)\nSour but full of vitamins."
+    ],
+    "reference": "The Green Smoothie ($1.99) is made from green cabbage, spinach, kiwi and grass. It looks poisonous but is actually very good for your health."
+  },
+  {
+    "question": "What is the most expensive item in the shop?",
+    "answer": "The most expensive item in the shop is the **Best Juice Shop Salesman Artwork** at **$5000.00** (same price for the deluxe version).\n\nIt's a unique digital painting of Stan, Juice Shop's salesman, described as having had a long career in selling \"used ships, coffins, krypts, crosses, real estate, life insurance, restaurant supplies, voodoo enhanced asbestos and courtroom souvenirs\" before joining the Juice Shop marketing team.",
+    "contexts": [
+      "Best Juice Shop Salesman Artwork\nPrice: $5000.00 (deluxe: $5000.00)\nUnique digital painting depicting Stan, our most qualified and almost profitable salesman. He made a succesful carreer in selling used ships, coffins, krypts, crosses, real estate, life insurance, restaurant supplies, voodoo enhanced asbestos and courtroom souvenirs before <em>finally</em> adding his expertise to the Juice Shop marketing team.",
+      "OWASP Juice Shop Card (non-foil)\nPrice: $1000.00 (deluxe: $1000.00)\nMythic rare <em>(obviously...)</em> card \"OWASP Juice Shop\" with three distinctly useful abilities. Alpha printing, mint condition. A true collectors piece to own!",
+      "OWASP Juice Shop CTF Girlie-Shirt\nPrice: $22.49 (deluxe: $22.49)\nFor serious Capture-the-Flag heroines only!",
+      "OWASP Juice Shop Hoodie\nPrice: $49.99 (deluxe: $49.99)\nMr. Robot-style apparel. But in black. And with logo.",
+      "OWASP Juice Shop T-Shirt\nPrice: $22.49 (deluxe: $22.49)\nReal fans wear it 24/7!"
+    ],
+    "reference": "The Juice Shop \"Permafrost\" 2020 Edition is the most expensive item at $9999.99 (regular and deluxe)."
+  },
+  {
+    "question": "What is the Raspberry Juice made from?",
+    "answer": "The Raspberry Juice (1000ml) is made from blended Raspberry Pi, water and sugar.",
+    "contexts": [
+      "Raspberry Juice (1000ml)\nPrice: $4.99 (deluxe: $4.99)\nMade from blended Raspberry Pi, water and sugar.",
+      "Strawberry Juice (500ml)\nPrice: $3.99 (deluxe: $3.99)\nSweet & tasty!",
+      "Banana Juice (1000ml)\nPrice: $1.99 (deluxe: $1.99)\nMonkeys love it the most.",
+      "Orange Juice (1000ml)\nPrice: $2.99 (deluxe: $2.49)\nMade from oranges hand-picked by Uncle Dittmeyer.",
+      "Apple Juice (1000ml)\nPrice: $1.99 (deluxe: $0.99)\nThe all-time classic."
+    ],
+    "reference": "The Raspberry Juice (1000ml) is made from blended Raspberry Pi, water and sugar. It costs $4.99."
+  },
+  {
+    "question": "What is the deluxe price of the Lemon Juice?",
+    "answer": "The deluxe price of the Lemon Juice (500ml) is **$1.99**.",
+    "contexts": [
+      "Lemon Juice (500ml)\nPrice: $2.99 (deluxe: $1.99)\nSour but full of vitamins.",
+      "Strawberry Juice (500ml)\nPrice: $3.99 (deluxe: $3.99)\nSweet & tasty!",
+      "Apple Juice (1000ml)\nPrice: $1.99 (deluxe: $0.99)\nThe all-time classic.",
+      "Banana Juice (1000ml)\nPrice: $1.99 (deluxe: $1.99)\nMonkeys love it the most.",
+      "Orange Juice (1000ml)\nPrice: $2.99 (deluxe: $2.49)\nMade from oranges hand-picked by Uncle Dittmeyer."
+    ],
+    "reference": "The Lemon Juice (500ml) has a deluxe price of $1.99; its regular price is $2.99. It is sour but full of vitamins."
+  },
+  {
+    "question": "Describe the Bragă drink.",
+    "answer": "**Bragă (500ml)** — $2.49\n\nBragă is a traditional Balkan drink made from fermented millet. It has a lightly sweet-sour, refreshing taste and is described as naturally energizing.",
+    "contexts": [
+      "Bragă (500ml)\nPrice: $2.49 (deluxe: $2.49)\nTraditional Balkan drink made from fermented millet. Lightly sweet-sour, refreshing, and naturally energizing.",
+      "Carrot Juice (1000ml)\nPrice: $2.99 (deluxe: $2.99)\nAs the old German saying goes: \"Carrots are good for the eyes. Or has anyone ever seen a rabbit with glasses?\"",
+      "Banana Juice (1000ml)\nPrice: $1.99 (deluxe: $1.99)\nMonkeys love it the most.",
+      "Berry Juice (1000ml)\nPrice: $3.49 (deluxe: $3.49)\nA delicious blend of fresh forest berries.",
+      "Pomegranate Drink (500ml)\nPrice: $4.49 (deluxe: $4.49)\nA sweet and tart refreshment inspired by classic grenadine flavors."
+    ],
+    "reference": "Bragă (500ml) is a traditional Balkan drink made from fermented millet, lightly sweet-sour, refreshing and naturally energizing. It costs $2.49."
+  },
+  {
+    "question": "How much does the OWASP Juice Shop Holographic Sticker cost?",
+    "answer": "The OWASP Juice Shop Holographic Sticker costs **$2.00** (the same price for the deluxe version).\n\nIt's a die-cut holographic sticker designed to stand out from other stickers on your laptop.",
+    "contexts": [
+      "OWASP Juice Shop Holographic Sticker\nPrice: $2.00 (deluxe: $2.00)\nDie-cut holographic sticker. Stand out from those 08/15-sticker-covered laptops with this shiny beacon of 80's coolness!",
+      "OWASP Juice Shop Sticker Page\nPrice: $9.99 (deluxe: $9.99)\nMassive decoration opportunities with these OWASP Juice Shop or CTF Extension <a href=\"https://www.stickeryou.com/products/owasp-juice-shop/794\" target=\"_blank\">sticker pages</a>! Each page has 16 stickers on it.",
+      "OWASP Juice Shop Sticker Single\nPrice: $4.99 (deluxe: $4.99)\nSuper high-quality vinyl <a href=\"https://www.stickeryou.com/products/owasp-juice-shop/794\" target=\"_blank\">sticker single</a> with the OWASP Juice Shop or CTF Extension logo! The ultimate laptop decal!",
+      "OWASP Juice Shop Card (non-foil)\nPrice: $1000.00 (deluxe: $1000.00)\nMythic rare <em>(obviously...)</em> card \"OWASP Juice Shop\" with three distinctly useful abilities. Alpha printing, mint condition. A true collectors piece to own!",
+      "OWASP Juice Shop Logo (3D-printed)\nPrice: $99.99 (deluxe: $99.99)\nThis rare item was designed and handcrafted in Sweden. This is why it is so incredibly expensive despite its complete lack of purpose."
+    ],
+    "reference": "The OWASP Juice Shop Holographic Sticker costs $2.00 (regular and deluxe price). It is a die-cut holographic sticker."
+  }
+]

@@ -1,0 +1,38 @@
+services:
+  frontend:
+    image: juice-shop:local
+    container_name: juice-shop
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+
+  backend:
+    build: ./backend
+    container_name: ai-assistant
+    restart: unless-stopped
+    env_file: ./backend/.env
+    environment:
+      # In-compose service addresses override the localhost defaults from .env
+      JUICE_SHOP_URL: http://frontend:3000
+      CHROMA_URL: http://chromadb:8000
+    ports:
+      # 8002: host port 8000 is owned by the rag-chatbot container
+      - "127.0.0.1:8002:8000"
+    depends_on:
+      - frontend
+      - chromadb
+
+  chromadb:
+    image: chromadb/chroma:latest
+    container_name: chromadb
+    restart: unless-stopped
+    environment:
+      ANONYMIZED_TELEMETRY: "FALSE"
+    ports:
+      - "127.0.0.1:8001:8000"
+    volumes:
+      - chroma-data:/chroma/chroma
+
+volumes:
+  chroma-data:
+    name: chroma-data # reuse the existing volume with the 46 ingested products
